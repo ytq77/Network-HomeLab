@@ -270,3 +270,4 @@ payload:
   - DOMAIN,s.yimg.jp
   # 英伟达浮窗
   - DOMAIN,gfwsl.geforce.com
+  - DOMAIN-SUFFIX,api.shuxiashu.top
