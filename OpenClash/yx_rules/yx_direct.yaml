@@ -206,3 +206,7 @@ payload:
   - DOMAIN,p1-ofp.static.pub
   - DOMAIN,p2-ofp.static.pub
   - DOMAIN,p3-ofp.static.pub
+  - DOMAIN-WILDCARD,autoscaling.*.amazonaws.com
+  - DOMAIN-WILDCARD,rds.*.amazonaws.com
+  - DOMAIN-WILDCARD,outposts.*.amazonaws.com
+  - DOMAIN-WILDCARD,ecs.*.amazonaws.com

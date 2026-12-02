@@ -271,3 +271,6 @@ payload:
   # 英伟达浮窗
   - DOMAIN,gfwsl.geforce.com
   - DOMAIN-SUFFIX,api.shuxiashu.top
+  - DOMAIN,ocsp.r2s24.amazontrust.com
+  - DOMAIN,crt.r2m01.amazontrust.com
+  - DOMAIN,geant.ocsp.sectigo.com
