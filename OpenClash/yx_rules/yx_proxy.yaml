@@ -274,5 +274,3 @@ payload:
   - DOMAIN,ocsp.r2s24.amazontrust.com
   - DOMAIN,crt.r2m01.amazontrust.com
   - DOMAIN,geant.ocsp.sectigo.com
-  
-  - DOMAIN-SUFFIX,iopq.net
