@@ -127,7 +127,7 @@ payload:
   - DOMAIN-SUFFIX,game.supermedo.com
   - DOMAIN-SUFFIX,np.supermedo.com
   
-  - DOMAIN-SUFFIX,iopq.net
+  # - DOMAIN-SUFFIX,iopq.net
   
 # 2026-11-12 候选增补：建议先直连，45 条
   - DOMAIN,crt.usertrust.com
