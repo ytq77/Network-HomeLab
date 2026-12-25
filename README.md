@@ -7,7 +7,6 @@
 ```
 Network-HomeLab/
 ├── AdGuardHome/          # AdGuardHome DNS 广告拦截配置
-├── MihomoParty/          # Windows 平台 Mihomo/Sparkle 客户端配置
 ├── OpenClash/            # OpenWrt/ImmortalWrt 平台 OpenClash 插件配置
 ├── RefuseADS/            # 广告拦截规则列表
 └── subconverter/         # 订阅转换工具 Docker 部署教程
@@ -51,26 +50,7 @@ DNS 级别的广告拦截和隐私保护工具，适用于路由器环境。
 - 支持 UDP 流量转发
 - 绕过中国大陆 IP，使用延迟低的 DNS
 
-### 3. MihomoParty (Sparkle)
-
-Windows 平台的 Clash 客户端，提供图形化界面和丰富的配置选项。
-
-**主要功能：**
-- 系统代理和 TUN 模式
-- 订阅管理和自动更新
-- 规则自定义和覆写
-- 连接监控和日志查看
-
-**相关文档：**
-- [Windows Mihomo 配置教程](./MihomoParty/Win-Mihomo.md)
-
-**关键配置：**
-- 支持 Clash 和通用订阅格式
-- 支持模板自定义订阅转换
-- DNS 配置使用运营商延迟低的 DNS
-- 支持 Steam 下载直连规则
-
-### 4. subconverter
+### 3. subconverter
 
 订阅转换工具，支持多种订阅格式之间的转换。
 
@@ -87,7 +67,7 @@ Windows 平台的 Clash 客户端，提供图形化界面和丰富的配置选�
 - Docker（Linux）
 - 默认端口：25500
 
-### 5. RefuseADS
+### 4. RefuseADS
 
 广告拦截规则集合，适用于 AdGuardHome 和浏览器扩展。
 
@@ -120,17 +100,12 @@ Windows 平台的 Clash 客户端，提供图形化界面和丰富的配置选�
    - 参考 [subconverter Docker 部署教程](./subconverter/dockerAnalysis.md)
    - 用于订阅转换和模板自定义
 
-2. **配置 MihomoParty**
-   - 参考 [Windows Mihomo 配置教程](./MihomoParty/Win-Mihomo.md)
-   - 导入订阅和配置规则
-
 ## 📝 配置要点
 
 ### DNS 配置
 
 - **AdGuardHome**：使用运营商延迟低的 DNS（如 `219.147.1.66`）
 - **OpenClash**：转发到 AdGuardHome（`127.0.0.1:5335`）
-- **MihomoParty**：使用阿里云 DNS（`https://dns.alidns.com/dns-query`）
 
 ### 规则配置
 
